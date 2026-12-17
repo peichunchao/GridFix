@@ -1,0 +1,160 @@
+:root{
+  --slate-950:#10151c; --slate-900:#171e27; --slate-800:#222b36; --line:rgba(255,255,255,.14);
+  --ink:#f3f5f6; --ink-2:#aeb8c2; --teal:#40e8d4; --teal-ink:#08231f;
+  --paper:#e9edee; --paper-ink:#141a21; --paper-2:#4b5762; --paper-line:#c3cbcf; --paper-teal:#076b5f;
+  --gutter:clamp(20px,5vw,72px); --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--slate-950);color:var(--ink);font:400 17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:3px solid var(--teal);outline-offset:4px;border-radius:4px}
+.wrap{max-width:calc(var(--max) + 2*var(--gutter));margin-inline:auto;padding-inline:var(--gutter)}
+.nb{display:inline-block}
+h1,h2,h3{font-weight:600;line-height:1.25;text-wrap:balance}
+html:lang(ja) body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif}
+html:lang(ko) body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all}
+html:lang(zh-Hans) body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
+html:lang(de) h2,html:lang(fr) h2,html:lang(es) h2{hyphens:auto}
+html:lang(en) h1{font-size:clamp(2.1rem,4.5vw,3.7rem)}
+html:is(:lang(de),:lang(fr),:lang(es)) h1{font-size:clamp(1.75rem,3.9vw,3.25rem)}
+html:lang(ja) h1{font-size:clamp(2rem,4.6vw,3.7rem)}
+html:is(:lang(en),:lang(de),:lang(fr),:lang(es)) body{line-height:1.6}
+html:is(:lang(en),:lang(de),:lang(fr),:lang(es)) .lead{max-width:34em}
+h1{font-size:clamp(2.6rem,6vw,4.75rem);line-height:1.14}
+h2{font-size:clamp(1.8rem,3.4vw,2.75rem)}
+h3{font-size:1.25rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:20;background:var(--teal);color:var(--teal-ink);padding:10px 16px}
+
+/* 頁首 */
+.top{position:sticky;top:0;z-index:10;background:var(--slate-950);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:clamp(4px,2vw,20px);min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;font-weight:600;font-size:1.1rem;text-decoration:none;min-height:44px}
+.brand img{width:32px;height:32px;border-radius:7px}
+.top nav{display:flex}
+.top nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--ink-2);font-size:.95rem;white-space:nowrap}
+.top nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:12px;background:var(--teal);color:var(--teal-ink);font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#8af4e7}
+.btn.small{min-height:44px;padding:0 18px;font-size:.95rem;border-radius:10px}
+
+.badge{display:inline-flex;min-height:54px}.badge img{height:54px;width:auto}
+.suggest{display:flex;justify-content:center;align-items:center;min-height:44px;padding:4px var(--gutter);background:var(--slate-800);font-size:.95rem;text-align:center}
+.lang{position:relative}
+.lang summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;color:var(--ink-2);font-weight:400;font-size:.95rem;white-space:nowrap}
+.lang summary:hover{color:var(--ink)}
+.lang summary::after{position:static;width:7px;height:7px;margin-top:-4px;border-color:currentColor}
+.lang[open] summary::after{transform:translateY(3px) rotate(225deg)}
+details.lang{border:0}
+.lang div{position:absolute;right:0;top:100%;min-width:180px;padding:8px;background:var(--slate-800);border:1px solid var(--line);border-radius:12px}
+.lang div a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;text-decoration:none}
+.lang div a:hover{background:var(--slate-900)}
+.lang a[aria-current]{color:var(--teal)}
+
+/* 主視覺 */
+.hero{padding-block:clamp(36px,6vw,80px) clamp(64px,9vw,120px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,6vw,88px);align-items:center}
+.lead{margin-top:24px;font-size:clamp(1.05rem,1.5vw,1.25rem);color:var(--ink-2);max-width:29em}
+.get{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.get small{font-size:.95rem;color:var(--ink-2)}
+.demo{width:100%;max-width:500px;justify-self:end}
+.stage{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:6px;background:var(--slate-800)}
+.stage img,.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.stage img{object-fit:cover}
+.stage .before{transform-origin:0 0;will-change:transform;max-width:none;display:none}
+.stage svg{overflow:visible;display:none}
+.live .before,.live svg{display:block}
+.stage line{stroke:var(--teal);stroke-width:3;stroke-linecap:round}
+.stage circle{fill:var(--teal);stroke:#08231f;stroke-width:1.5}
+.ctl{display:none;margin-top:16px}
+.live + .ctl{display:block}
+.ctl div{display:flex;gap:16px;justify-content:space-between;font-size:.95rem;color:var(--ink-2)}
+.ctl output{white-space:nowrap}
+.ctl label{color:var(--ink)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:ew-resize;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:linear-gradient(90deg,var(--teal) var(--p,0%),rgba(255,255,255,.28) var(--p,0%))}
+input[type=range]::-moz-range-track{height:3px;border-radius:2px;background:rgba(255,255,255,.28)}
+input[type=range]::-moz-range-progress{height:3px;background:var(--teal)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-12.5px;border-radius:50%;background:#fff;border:0}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#fff;border:0}
+
+/* 三種校正方式 */
+.way{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,112px)}
+.way .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
+.way p{margin-top:18px;color:var(--ink-2);max-width:31em}
+.way.flip .wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.way.flip .txt{order:2}
+.pair{display:grid;grid-template-columns:3fr 5fr;gap:clamp(10px,1.6vw,20px);align-items:end}
+figure img{border-radius:6px;width:100%}
+figcaption{margin-top:10px;font-size:.95rem;color:var(--ink-2)}
+.phones{display:flex;justify-content:center;gap:clamp(12px,2.4vw,32px)}
+.phone{width:min(48%,290px);aspect-ratio:290/560;overflow:hidden;background:#000;border:1px solid #465260;border-bottom:0;border-radius:38px 38px 0 0;padding:8px 8px 0}
+.phone img{width:100%;border-radius:30px 30px 0 0}
+.phones figure{width:min(48%,290px)}.phones figure .phone{width:100%;aspect-ratio:290/488}
+
+/* 淺色區 */
+.paper{background:var(--paper);color:var(--paper-ink);padding-block:clamp(64px,9vw,120px)}
+.paper :focus-visible{outline-color:var(--paper-teal)}
+.paper .intro{margin-top:16px;color:var(--paper-2);max-width:36em}
+.scroll{overflow-x:auto;margin-top:36px}
+table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.55}
+th,td{text-align:left;vertical-align:top;padding:16px 20px 16px 0;border-bottom:1px solid var(--paper-line)}
+thead th{font-size:1.1rem;border-bottom:2px solid var(--paper-ink)}
+tbody th{font-weight:600;width:24%}
+td{width:38%}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+.plans p{color:var(--paper-2);margin-top:4px}
+.fine{margin-top:32px;font-size:.95rem;color:var(--paper-2);max-width:44em}
+
+/* 隱私與作者 */
+.two{padding-block:clamp(64px,9vw,120px)}
+.two .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,104px)}
+.two p{margin-top:18px;color:var(--ink-2);max-width:32em}
+.two a{color:var(--teal)}
+.end{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,104px)}
+.end .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:28px 40px}
+.end .ico{width:88px;height:88px;border-radius:20px}
+.end .say{flex:1 1 300px}.end p{color:var(--ink-2);margin-top:6px}
+
+footer{border-top:1px solid var(--line);padding-block:28px 44px;font-size:.95rem;color:var(--ink-2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center}
+footer a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+footer a:hover{color:var(--ink);text-decoration:underline}
+footer span{margin-right:auto}
+
+footer small{flex-basis:100%;margin-top:12px;font-size:.85rem;line-height:1.6}
+
+/* 支援頁 */
+.doc{padding-block:clamp(48px,7vw,88px) clamp(72px,9vw,120px)}
+.doc .wrap{max-width:calc(760px + 2*var(--gutter))}
+.doc h1{font-size:clamp(2.2rem,5vw,3.25rem)}
+.doc h2{font-size:1.5rem;margin:56px 0 8px}
+.doc > .wrap > p{color:var(--ink-2);margin-top:16px}
+.doc p a{color:var(--teal);overflow-wrap:anywhere}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 36px 16px 0;font-weight:600;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:26px;width:9px;height:9px;border:solid var(--teal);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(5px) rotate(225deg)}
+details p{padding:0 36px 20px 0;color:var(--ink-2)}
+
+@media (max-width:820px){
+  .hero .wrap,.way .wrap,.way.flip .wrap,.two .wrap{grid-template-columns:minmax(0,1fr)}
+  .way.flip .txt{order:0}
+  .demo{justify-self:center}
+  .plans{grid-template-columns:1fr;gap:20px}
+}
+@media (max-width:560px){
+  .top .btn{display:none}
+  .top .opt{display:none}
+  .lang{margin-right:-12px}
+  .paper thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .paper table,.paper tbody,.paper tr,.paper th,.paper td{display:block;width:100%}
+  .paper tr{padding:16px 0;border-bottom:1px solid var(--paper-line)}
+  .paper tbody th,.paper td{border:0;padding:2px 0}
+  .paper td{display:grid;grid-template-columns:5em 1fr}
+  .paper td::before{content:attr(data-k);color:var(--paper-2)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (min-width:821px){.demo{max-width:clamp(340px,calc((100svh - 250px)*.75),500px)}}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GridFix：iPhone 与 iPad 的透视校正 App</title>
+<meta name="description" content="拍歪的建筑，一秒拉直。自动校正、画线指定，或用实时校正相机在拍摄时就拉正。照片不离开你的设备。">
+<link rel="canonical" href="https://gridfixapp.com/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://gridfixapp.com/">
+<link rel="alternate" hreflang="zh-Hans" href="https://gridfixapp.com/zh-hans/">
+<link rel="alternate" hreflang="en" href="https://gridfixapp.com/en/">
+<link rel="alternate" hreflang="ja" href="https://gridfixapp.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://gridfixapp.com/ko/">
+<link rel="alternate" hreflang="de" href="https://gridfixapp.com/de/">
+<link rel="alternate" hreflang="fr" href="https://gridfixapp.com/fr/">
+<link rel="alternate" hreflang="es" href="https://gridfixapp.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://gridfixapp.com/en/">
+<meta name="theme-color" content="#10151c">
+<meta name="apple-itunes-app" content="app-id=6792030548">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GridFix">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="GridFix：iPhone 与 iPad 的透视校正 App">
+<meta property="og:description" content="拍歪的建筑，一秒拉直。自动校正、画线指定，或用实时校正相机在拍摄时就拉正。照片不离开你的设备。">
+<meta property="og:url" content="https://gridfixapp.com/zh-hans/">
+<meta property="og:image" content="https://gridfixapp.com/img/og-zh-Hans.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/icon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/zh-hans/"><img src="/img/icon-180.png" alt="" width="32" height="32">GridFix</a>
+<nav aria-label="主菜单"><a class="opt" href="/zh-hans/#ways">功能</a><a class="opt" href="/zh-hans/#plans">方案</a><a href="/zh-hans/support/">支持</a></nav>
+<details class="lang"><summary aria-label="语言: 简体中文">简体中文</summary><div><a href="/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" aria-current=page>简体中文</a><a href="/en/" lang="en" hreflang="en">English</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/es/" lang="es" hreflang="es">Español</a></div></details>
+<a class="btn small" href="https://apps.apple.com/app/id6792030548">下载 App</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<div><h1><span class="nb">拍歪的建筑，</span><span class="nb">一秒拉直。</span></h1>
+<p class="lead">GridFix 是 iPhone 与 iPad 的透视校正 App。拍好的照片可以自动校正，也可以画线指定哪里要直；用内置相机拍，按下快门时就已经是正的。</p>
+<div class="get"><a class="badge" href="https://apps.apple.com/app/id6792030548"><img src="/img/badge/zh-Hans.svg" alt="在 App Store 下载" height="54"></a><small>免费下载，需要 iOS 18 或更高版本</small></div></div>
+<div class="demo">
+<div class="stage" id="stage" data-b="原图" data-a="校正后" data-p="校正 {n}%">
+<img src="/img/lobby-after.webp" alt="校正后的大堂照片，接待台后方的石墙左右两侧都是垂直的" width="1200" height="1601" fetchpriority="high">
+<img class="before" id="before" src="/img/lobby-before.webp" alt="">
+<svg aria-hidden="true" id="guides"><g><line/><circle r="6"/><circle r="6"/></g><g><line/><circle r="6"/><circle r="6"/></g></svg>
+</div>
+<div class="ctl"><div><label for="amt">向右拖动，把墙面拉直</label><output id="state" for="amt">原图</output></div>
+<input type="range" id="amt" min="0" max="100" value="0" step="1"></div>
+</div></div></section>
+
+<section class="way" id="ways"><div class="wrap">
+<div class="txt"><h2>自动校正</h2><p>点一下，GridFix 会分析照片里的建筑线条，估算拍摄时的仰角和镜头焦距，再把垂直线拉正。通常不到 1 秒。</p><p>树木、行人和天空会先排除，避免被它们的线条误导。正对建筑立面时，也可以连水平线一起校正。</p></div>
+<div class="pair">
+<figure><img src="/img/street-before.webp" alt="从路口仰拍的老银行建筑，两侧高楼向内倾斜" width="900" height="1200" loading="lazy"><figcaption>原图</figcaption></figure>
+<figure><img src="/img/street-after.webp" alt="同一栋建筑校正后，立柱与外墙都是垂直的" width="1000" height="1333" loading="lazy"><figcaption>自动校正后的 App 画面</figcaption></figure>
+</div></div></section>
+
+<section class="way flip"><div class="wrap">
+<div class="txt"><h2><span class="nb">画两条线，</span><span class="nb">指定哪里要直</span></h2><p>自动校正找不到线索时，沿着墙角、窗框或柱子画线，方向会自动判断。左右两侧各画一条，画面就会拉正。</p><p>双击照片可以放大对齐，拖动时角落有放大镜，手指不会挡住正在对的边缘。</p><p>还要再调，镜头变形、垂直、水平、旋转和宽高比都有各自的滑块。</p></div>
+<div class="phones">
+<div class="phone"><img src="/img/guides-zh-Hans.webp" alt="GridFix 编辑画面，大楼左右两侧各有一条黄色引导线" width="720" height="1565" loading="lazy"></div>
+<div class="phone"><img src="/img/detail-zh-Hans.webp" alt="GridFix 细节编辑画面，照片下方是镜头变形、垂直变形等滑块" width="720" height="1565" loading="lazy"></div>
+</div></div></section>
+
+<section class="way"><div class="wrap">
+<div class="txt"><h2><span class="nb">拍的当下</span><span class="nb">就已经是正的</span></h2><p>实时校正相机会根据手机的角度，直接在取景器里拉正垂直线。看到什么，就拍到什么，录像也一样。</p><p>画面上方会显示俯仰与水平角度。左右歪斜超过 1° 时数字会变黄，提醒你先把手机扶正。</p></div>
+<div class="phones">
+<figure><div class="phone"><img src="/img/live-camera.webp" alt="实时校正相机拍摄电梯厅的画面，上方显示俯仰 6.9 度" width="720" height="1347" loading="lazy"></div><figcaption>拍照</figcaption></figure>
+<figure><div class="phone"><img src="/img/live-video.webp" alt="实时校正录像拍摄街角大楼的画面，上方显示俯仰 12 度" width="720" height="1347" loading="lazy"></div><figcaption>录像</figcaption></figure>
+</div></div></section>
+
+<section class="paper" id="plans"><div class="wrap">
+<h2><span class="nb">校正免费，</span><span class="nb">付费的是导出</span></h2>
+<p class="intro">自动校正、引导线、细节调整和裁剪，免费版都能用，也没有水印。需要原始分辨率、RAW 或录像时再付费。</p>
+<div class="scroll"><table><thead><tr><th scope="col">项目</th><th scope="col">免费版</th><th scope="col">订阅或买断</th></tr></thead><tbody><tr><th scope="row">校正功能</th><td data-k="免费版">全部开放</td><td data-k="付费">全部开放</td></tr><tr><th scope="row">导入</th><td data-k="免费版">JPG、HEIF、PNG</td><td data-k="付费">另加 RAW（ProRAW、DNG 等）</td></tr><tr><th scope="row">导出次数</th><td data-k="免费版">每天 3 次</td><td data-k="付费">不限次数</td></tr><tr><th scope="row">导出尺寸</th><td data-k="免费版">长边最大 2048px</td><td data-k="付费">原始分辨率，最高 48MP</td></tr><tr><th scope="row">导出格式</th><td data-k="免费版">JPEG</td><td data-k="付费">另加 JPEG MAX、HEIF MAX、PNG、TIFF、DNG</td></tr><tr><th scope="row">相机拍照</th><td data-k="免费版">每天 10 张，JPG</td><td data-k="付费">不限张数，另加 HEIF、MAX、ProRAW</td></tr><tr><th scope="row">实时校正录像</th><td data-k="免费版">不包含</td><td data-k="付费">H.264、HEVC</td></tr><tr><th scope="row">拍摄信息与位置</th><td data-k="免费版">不保留位置与镜头信息</td><td data-k="付费">完整保留</td></tr></tbody></table></div>
+<div class="plans"><div><h3>月付</h3><p>每月自动续订，可随时取消。</p></div><div><h3>年付</h3><p>每年自动续订，可随时取消。</p></div><div><h3>买断</h3><p>付一次，永久使用，不会续订。</p></div></div>
+<p class="fine">价格因国家或地区而异，以 App 内购买页面显示的为准。请在订阅周期结束前至少 24 小时取消。ProRAW 拍摄需要支持的 iPhone 机型。</p>
+</div></section>
+
+<section class="two"><div class="wrap">
+<div><h2>照片不离开你的设备</h2><p>所有分析与校正都在 iPhone 或 iPad 上完成。无需注册账号，照片不会上传到任何服务器。导出一律另存为新文件，原始照片不会被覆盖。</p><p><a href="/policy/">阅读隐私政策</a></p></div>
+<div><h2>由摄影师开发</h2><p>GridFix 由 Paddy Chao 开发。Paddy 从 2014 年开始用手机拍照，主要拍街头、风景、空间与建筑，2017 年以手机作品获得 IPPAWARDS 建筑组第一名。</p><p><a href="https://www.instagram.com/paddychao.photo/">在 Instagram 看 Paddy 的作品</a></p></div>
+</div></section>
+
+<section class="end"><div class="wrap"><img class="ico" src="/img/icon-180.png" alt="" width="88" height="88" loading="lazy">
+<div class="say"><h2>找一张拍歪的照片试试</h2><p>支持 iPhone 与 iPad，界面有繁中、简中、英、日、韩、德、法、西 8 种语言。</p></div><a class="btn" href="https://apps.apple.com/app/id6792030548">在 App Store 下载</a></div></section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 GridFix</span>
+<a href="/zh-hans/support/">支持</a><a href="/policy/">隐私政策</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款</a><a href="mailto:info@gridfixapp.com">info@gridfixapp.com</a>
+<small lang="en">Apple, the Apple logo, iPhone, and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</small>
+</div></footer>
+<script>
+(()=>{const S={"zh-Hant": "以繁體中文瀏覽", "zh-Hans": "以简体中文浏览", "en": "View this page in English", "ja": "日本語で表示", "ko": "한국어로 보기", "de": "Diese Seite auf Deutsch ansehen", "fr": "Voir cette page en français", "es": "Ver esta página en español"},n=navigator.language||'',z=/^zh/i.test(n),k=z?(/hans|cn|sg|my/i.test(n)?'zh-Hans':'zh-Hant'):n.slice(0,2).toLowerCase(),d=document;
+d.addEventListener('click',e=>{const m=d.querySelector('.lang');if(!m.contains(e.target))m.open=false});
+d.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=d.querySelector('.lang');if(m.open){m.open=false;m.firstElementChild.focus()}}});
+if(!S[k]||k===d.documentElement.lang||d.referrer.startsWith(location.origin))return;
+const l=d.querySelector('link[hreflang="'+k+'"]'),a=d.createElement('a');a.className='suggest';a.lang=k;a.href=new URL(l.href).pathname;a.textContent=S[k];d.querySelector('.top').before(a)})();
+</script>
+<script>
+(()=>{
+const st=document.getElementById('stage'),im=document.getElementById('before'),r=document.getElementById('amt'),o=document.getElementById('state');
+const A=[[0,0],[1,0],[1,1],[0,1]],B=[[-1.34141,-1.62159],[2.40099,-1.54535],[.99647,1.03696],[-.00118,1.02823]];
+const G=[[[.2325,.49],[.2325,.775]],[[.7845,.485],[.7845,.73]]];
+// 單位正方形 → 四邊形的投影矩陣
+function sq([a,b,c,d]){const dx1=b[0]-c[0],dx2=d[0]-c[0],sx=a[0]-b[0]+c[0]-d[0],dy1=b[1]-c[1],dy2=d[1]-c[1],sy=a[1]-b[1]+c[1]-d[1],q=dx1*dy2-dx2*dy1,g=(sx*dy2-dx2*sy)/q,h=(dx1*sy-sx*dy1)/q;
+return[b[0]-a[0]+g*b[0],d[0]-a[0]+h*d[0],a[0],b[1]-a[1]+g*b[1],d[1]-a[1]+h*d[1],a[1],g,h,1]}
+function inv([a,b,c,d,e,f,g,h,i]){return[e*i-f*h,c*h-b*i,b*f-c*e,f*g-d*i,a*i-c*g,c*d-a*f,d*h-e*g,b*g-a*h,a*e-b*d]}
+const ap=(m,[x,y])=>{const w=m[6]*x+m[7]*y+m[8];return[(m[0]*x+m[1]*y+m[2])/w,(m[3]*x+m[4]*y+m[5])/w]};
+const back=inv(sq(B)),src=G.map(l=>l.map(p=>ap(back,p)));
+const gs=[...document.querySelectorAll('#guides g')];
+function draw(){const t=r.value/100,w=st.clientWidth,h=st.clientHeight,m=sq(A.map((p,i)=>[p[0]+(B[i][0]-p[0])*t,p[1]+(B[i][1]-p[1])*t]));
+im.style.transform=`matrix3d(${[m[0],m[3]*h/w,0,m[6]/w,m[1]*w/h,m[4],0,m[7]/h,0,0,1,0,m[2]*w,m[5]*h,0,1]})`;
+im.style.opacity=t>.94?(1-t)/.06:1;
+src.forEach((l,i)=>{const[p,q]=l.map(v=>{const z=ap(m,v);return[z[0]*w,z[1]*h]}),[ln,c1,c2]=gs[i].children;
+ln.setAttribute('x1',p[0]);ln.setAttribute('y1',p[1]);ln.setAttribute('x2',q[0]);ln.setAttribute('y2',q[1]);
+c1.setAttribute('cx',p[0]);c1.setAttribute('cy',p[1]);c2.setAttribute('cx',q[0]);c2.setAttribute('cy',q[1])});
+o.textContent=t==0?st.dataset.b:t==1?st.dataset.a:st.dataset.p.replace('{n}',r.value);r.setAttribute('aria-valuetext',o.textContent);r.style.setProperty('--p',r.value+'%')}
+let raf;const stop=()=>cancelAnimationFrame(raf);
+r.addEventListener('input',()=>{stop();touched=true;draw()});r.addEventListener('pointerdown',()=>{stop();touched=true});
+let touched=false;
+im.decode().then(()=>{st.classList.add('live');new ResizeObserver(draw).observe(st);draw();
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+setTimeout(()=>{if(touched)return;const t0=performance.now();(function f(n){const k=Math.min(1,Math.max(0,(n-t0)/1600)),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;r.value=Math.round(e*100);draw();if(k<1)raf=requestAnimationFrame(f)})(t0)},1100)}).catch(()=>{});
+})();
+</script>
+</body>
+</html>

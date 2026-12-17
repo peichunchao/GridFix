@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GridFix: iPhone과 iPad용 원근 보정 앱</title>
+<meta name="description" content="기울어진 건물을 한 번에 반듯하게. 자동 보정, 가이드라인, 촬영 중 실시간 보정을 지원합니다. 사진은 기기를 떠나지 않습니다.">
+<link rel="canonical" href="https://gridfixapp.com/ko/">
+<link rel="alternate" hreflang="zh-Hant" href="https://gridfixapp.com/">
+<link rel="alternate" hreflang="zh-Hans" href="https://gridfixapp.com/zh-hans/">
+<link rel="alternate" hreflang="en" href="https://gridfixapp.com/en/">
+<link rel="alternate" hreflang="ja" href="https://gridfixapp.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://gridfixapp.com/ko/">
+<link rel="alternate" hreflang="de" href="https://gridfixapp.com/de/">
+<link rel="alternate" hreflang="fr" href="https://gridfixapp.com/fr/">
+<link rel="alternate" hreflang="es" href="https://gridfixapp.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://gridfixapp.com/en/">
+<meta name="theme-color" content="#10151c">
+<meta name="apple-itunes-app" content="app-id=6792030548">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GridFix">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="GridFix: iPhone과 iPad용 원근 보정 앱">
+<meta property="og:description" content="기울어진 건물을 한 번에 반듯하게. 자동 보정, 가이드라인, 촬영 중 실시간 보정을 지원합니다. 사진은 기기를 떠나지 않습니다.">
+<meta property="og:url" content="https://gridfixapp.com/ko/">
+<meta property="og:image" content="https://gridfixapp.com/img/og-ko.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/icon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/ko/"><img src="/img/icon-180.png" alt="" width="32" height="32">GridFix</a>
+<nav aria-label="주 메뉴"><a class="opt" href="/ko/#ways">기능</a><a class="opt" href="/ko/#plans">요금제</a><a href="/ko/support/">지원</a></nav>
+<details class="lang"><summary aria-label="언어: 한국어">한국어</summary><div><a href="/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/en/" lang="en" hreflang="en">English</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko" aria-current=page>한국어</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/es/" lang="es" hreflang="es">Español</a></div></details>
+<a class="btn small" href="https://apps.apple.com/app/id6792030548">앱 받기</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<div><h1><span class="nb">기울어진 건물을</span> <span class="nb">한 번에 반듯하게.</span></h1>
+<p class="lead">GridFix는 iPhone과 iPad용 원근 보정 앱입니다. 찍어 둔 사진은 자동으로 보정하거나, 선을 그어 어디가 곧아야 하는지 직접 정할 수 있습니다. 내장 카메라로 찍으면 셔터를 누르는 순간 이미 반듯합니다.</p>
+<div class="get"><a class="badge" href="https://apps.apple.com/app/id6792030548"><img src="/img/badge/ko.svg" alt="App Store에서 다운로드" height="54"></a><small>무료 다운로드, iOS 18 이상 필요</small></div></div>
+<div class="demo">
+<div class="stage" id="stage" data-b="원본" data-a="보정 후" data-p="{n}% 보정">
+<img src="/img/lobby-after.webp" alt="보정된 로비 사진. 안내 데스크 뒤 돌벽의 양쪽 끝이 수직이다" width="1200" height="1601" fetchpriority="high">
+<img class="before" id="before" src="/img/lobby-before.webp" alt="">
+<svg aria-hidden="true" id="guides"><g><line/><circle r="6"/><circle r="6"/></g><g><line/><circle r="6"/><circle r="6"/></g></svg>
+</div>
+<div class="ctl"><div><label for="amt">오른쪽으로 밀어 벽을 반듯하게</label><output id="state" for="amt">원본</output></div>
+<input type="range" id="amt" min="0" max="100" value="0" step="1"></div>
+</div></div></section>
+
+<section class="way" id="ways"><div class="wrap">
+<div class="txt"><h2>자동 보정</h2><p>한 번 누르면 사진 속 건물의 선을 분석하고, 촬영 당시의 기울기와 초점 거리를 추정해 수직선을 바로 세웁니다. 보통 1초도 걸리지 않습니다.</p><p>나무, 사람, 하늘은 먼저 제외해 그 선에 영향을 받지 않게 합니다. 건물을 정면에서 찍었다면 수평도 함께 보정할 수 있습니다.</p></div>
+<div class="pair">
+<figure><img src="/img/street-before.webp" alt="길에서 올려다본 오래된 은행 건물. 양옆의 빌딩이 안쪽으로 기울어 있다" width="900" height="1200" loading="lazy"><figcaption>원본</figcaption></figure>
+<figure><img src="/img/street-after.webp" alt="같은 건물을 보정한 모습. 기둥과 외벽이 수직이다" width="1000" height="1333" loading="lazy"><figcaption>자동 보정 후 앱 화면</figcaption></figure>
+</div></div></section>
+
+<section class="way flip"><div class="wrap">
+<div class="txt"><h2><span class="nb">선 두 개로</span> <span class="nb">기준을 직접 정하기</span></h2><p>자동 보정에 필요한 단서가 부족하면 벽 모서리, 창틀, 기둥을 따라 선을 그으세요. 방향은 자동으로 판단합니다. 좌우에 하나씩 그으면 사진이 바로 섭니다.</p><p>두 번 탭하면 확대되고, 드래그하는 동안 모서리에 돋보기가 나타나 맞추려는 가장자리가 손가락에 가려지지 않습니다.</p><p>더 다듬고 싶다면 렌즈 왜곡, 수직, 수평, 회전, 종횡비를 슬라이더로 따로 조정할 수 있습니다.</p></div>
+<div class="phones">
+<div class="phone"><img src="/img/guides-ko.webp" alt="GridFix 편집 화면. 빌딩 양쪽에 노란 가이드라인이 있다" width="720" height="1565" loading="lazy"></div>
+<div class="phone"><img src="/img/detail-ko.webp" alt="GridFix 세부 편집 화면. 렌즈 왜곡, 수직 등의 슬라이더가 보인다" width="720" height="1565" loading="lazy"></div>
+</div></div></section>
+
+<section class="way"><div class="wrap">
+<div class="txt"><h2><span class="nb">찍는 순간</span> <span class="nb">이미 반듯합니다</span></h2><p>실시간 보정 카메라는 휴대폰의 각도에 맞춰 뷰파인더에서 바로 수직선을 세웁니다. 보이는 그대로 찍히며, 동영상도 마찬가지입니다.</p><p>화면 위쪽에 상하 각도와 수평 각도가 표시됩니다. 좌우로 1° 넘게 기울면 숫자가 노란색으로 바뀌어 휴대폰을 바로잡을 수 있습니다.</p></div>
+<div class="phones">
+<figure><div class="phone"><img src="/img/live-camera.webp" alt="엘리베이터 홀을 비추는 실시간 보정 카메라. 상하 각도 6.9도 표시" width="720" height="1347" loading="lazy"></div><figcaption>사진</figcaption></figure>
+<figure><div class="phone"><img src="/img/live-video.webp" alt="모퉁이 빌딩을 찍는 실시간 보정 동영상. 상하 각도 12도 표시" width="720" height="1347" loading="lazy"></div><figcaption>동영상</figcaption></figure>
+</div></div></section>
+
+<section class="paper" id="plans"><div class="wrap">
+<h2><span class="nb">보정은 무료,</span> <span class="nb">내보내기만 유료</span></h2>
+<p class="intro">자동 보정, 가이드라인, 세부 편집, 자르기는 무료 버전에서도 모두 쓸 수 있고 워터마크도 없습니다. 원본 해상도, RAW, 동영상이 필요할 때 결제하세요.</p>
+<div class="scroll"><table><thead><tr><th scope="col">항목</th><th scope="col">무료</th><th scope="col">구독 또는 평생 이용</th></tr></thead><tbody><tr><th scope="row">보정 기능</th><td data-k="무료">모두 제공</td><td data-k="유료">모두 제공</td></tr><tr><th scope="row">가져오기</th><td data-k="무료">JPG, HEIF, PNG</td><td data-k="유료">RAW(ProRAW, DNG 등) 추가</td></tr><tr><th scope="row">내보내기 횟수</th><td data-k="무료">하루 3회</td><td data-k="유료">무제한</td></tr><tr><th scope="row">내보내기 크기</th><td data-k="무료">긴 변 최대 2048px</td><td data-k="유료">원본 해상도, 최대 48MP</td></tr><tr><th scope="row">내보내기 포맷</th><td data-k="무료">JPEG</td><td data-k="유료">JPEG MAX, HEIF MAX, PNG, TIFF, DNG 추가</td></tr><tr><th scope="row">카메라 촬영</th><td data-k="무료">하루 10장, JPG</td><td data-k="유료">무제한, HEIF, MAX, ProRAW 추가</td></tr><tr><th scope="row">실시간 보정 동영상</th><td data-k="무료">미포함</td><td data-k="유료">H.264, HEVC</td></tr><tr><th scope="row">촬영 정보와 위치</th><td data-k="무료">위치와 렌즈 정보 제거</td><td data-k="유료">모두 유지</td></tr></tbody></table></div>
+<div class="plans"><div><h3>월간</h3><p>매월 자동 갱신되며 언제든 취소할 수 있습니다.</p></div><div><h3>연간</h3><p>매년 자동 갱신되며 언제든 취소할 수 있습니다.</p></div><div><h3>평생 이용</h3><p>한 번 결제로 평생 사용하며 갱신되지 않습니다.</p></div></div>
+<p class="fine">가격은 국가나 지역에 따라 다르며 앱의 구입 화면에 표시됩니다. 구독은 현재 기간 종료 최소 24시간 전에 취소하세요. ProRAW 촬영에는 지원되는 iPhone이 필요합니다.</p>
+</div></section>
+
+<section class="two"><div class="wrap">
+<div><h2>사진은 기기를 떠나지 않습니다</h2><p>모든 분석과 보정은 iPhone이나 iPad 안에서 이루어집니다. 계정이 필요 없고, 사진을 서버에 올리지 않습니다. 내보낸 사진은 항상 새 파일로 저장되어 원본을 덮어쓰지 않습니다.</p><p><a href="/policy/#en">개인정보 처리방침 읽기</a></p></div>
+<div><h2>사진가가 만든 앱</h2><p>GridFix는 Paddy Chao가 만들었습니다. 2014년부터 휴대폰으로 거리, 풍경, 공간, 건축을 찍어 왔으며, 2017년에는 휴대폰 사진으로 IPPAWARDS 건축 부문 1위를 수상했습니다.</p><p><a href="https://www.instagram.com/paddychao.photo/">Instagram에서 작품 보기</a></p></div>
+</div></section>
+
+<section class="end"><div class="wrap"><img class="ico" src="/img/icon-180.png" alt="" width="88" height="88" loading="lazy">
+<div class="say"><h2>기울어진 사진으로 시험해 보세요</h2><p>iPhone과 iPad를 지원하며 한국어, 영어, 중국어(번체, 간체), 일본어, 독일어, 프랑스어, 스페인어로 쓸 수 있습니다.</p></div><a class="btn" href="https://apps.apple.com/app/id6792030548">App Store에서 다운로드</a></div></section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 GridFix</span>
+<a href="/ko/support/">지원</a><a href="/policy/#en">개인정보 처리방침</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용 약관</a><a href="mailto:info@gridfixapp.com">info@gridfixapp.com</a>
+<small lang="en">Apple, the Apple logo, iPhone, and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</small>
+</div></footer>
+<script>
+(()=>{const S={"zh-Hant": "以繁體中文瀏覽", "zh-Hans": "以简体中文浏览", "en": "View this page in English", "ja": "日本語で表示", "ko": "한국어로 보기", "de": "Diese Seite auf Deutsch ansehen", "fr": "Voir cette page en français", "es": "Ver esta página en español"},n=navigator.language||'',z=/^zh/i.test(n),k=z?(/hans|cn|sg|my/i.test(n)?'zh-Hans':'zh-Hant'):n.slice(0,2).toLowerCase(),d=document;
+d.addEventListener('click',e=>{const m=d.querySelector('.lang');if(!m.contains(e.target))m.open=false});
+d.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=d.querySelector('.lang');if(m.open){m.open=false;m.firstElementChild.focus()}}});
+if(!S[k]||k===d.documentElement.lang||d.referrer.startsWith(location.origin))return;
+const l=d.querySelector('link[hreflang="'+k+'"]'),a=d.createElement('a');a.className='suggest';a.lang=k;a.href=new URL(l.href).pathname;a.textContent=S[k];d.querySelector('.top').before(a)})();
+</script>
+<script>
+(()=>{
+const st=document.getElementById('stage'),im=document.getElementById('before'),r=document.getElementById('amt'),o=document.getElementById('state');
+const A=[[0,0],[1,0],[1,1],[0,1]],B=[[-1.34141,-1.62159],[2.40099,-1.54535],[.99647,1.03696],[-.00118,1.02823]];
+const G=[[[.2325,.49],[.2325,.775]],[[.7845,.485],[.7845,.73]]];
+// 單位正方形 → 四邊形的投影矩陣
+function sq([a,b,c,d]){const dx1=b[0]-c[0],dx2=d[0]-c[0],sx=a[0]-b[0]+c[0]-d[0],dy1=b[1]-c[1],dy2=d[1]-c[1],sy=a[1]-b[1]+c[1]-d[1],q=dx1*dy2-dx2*dy1,g=(sx*dy2-dx2*sy)/q,h=(dx1*sy-sx*dy1)/q;
+return[b[0]-a[0]+g*b[0],d[0]-a[0]+h*d[0],a[0],b[1]-a[1]+g*b[1],d[1]-a[1]+h*d[1],a[1],g,h,1]}
+function inv([a,b,c,d,e,f,g,h,i]){return[e*i-f*h,c*h-b*i,b*f-c*e,f*g-d*i,a*i-c*g,c*d-a*f,d*h-e*g,b*g-a*h,a*e-b*d]}
+const ap=(m,[x,y])=>{const w=m[6]*x+m[7]*y+m[8];return[(m[0]*x+m[1]*y+m[2])/w,(m[3]*x+m[4]*y+m[5])/w]};
+const back=inv(sq(B)),src=G.map(l=>l.map(p=>ap(back,p)));
+const gs=[...document.querySelectorAll('#guides g')];
+function draw(){const t=r.value/100,w=st.clientWidth,h=st.clientHeight,m=sq(A.map((p,i)=>[p[0]+(B[i][0]-p[0])*t,p[1]+(B[i][1]-p[1])*t]));
+im.style.transform=`matrix3d(${[m[0],m[3]*h/w,0,m[6]/w,m[1]*w/h,m[4],0,m[7]/h,0,0,1,0,m[2]*w,m[5]*h,0,1]})`;
+im.style.opacity=t>.94?(1-t)/.06:1;
+src.forEach((l,i)=>{const[p,q]=l.map(v=>{const z=ap(m,v);return[z[0]*w,z[1]*h]}),[ln,c1,c2]=gs[i].children;
+ln.setAttribute('x1',p[0]);ln.setAttribute('y1',p[1]);ln.setAttribute('x2',q[0]);ln.setAttribute('y2',q[1]);
+c1.setAttribute('cx',p[0]);c1.setAttribute('cy',p[1]);c2.setAttribute('cx',q[0]);c2.setAttribute('cy',q[1])});
+o.textContent=t==0?st.dataset.b:t==1?st.dataset.a:st.dataset.p.replace('{n}',r.value);r.setAttribute('aria-valuetext',o.textContent);r.style.setProperty('--p',r.value+'%')}
+let raf;const stop=()=>cancelAnimationFrame(raf);
+r.addEventListener('input',()=>{stop();touched=true;draw()});r.addEventListener('pointerdown',()=>{stop();touched=true});
+let touched=false;
+im.decode().then(()=>{st.classList.add('live');new ResizeObserver(draw).observe(st);draw();
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+setTimeout(()=>{if(touched)return;const t0=performance.now();(function f(n){const k=Math.min(1,Math.max(0,(n-t0)/1600)),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;r.value=Math.round(e*100);draw();if(k<1)raf=requestAnimationFrame(f)})(t0)},1100)}).catch(()=>{});
+})();
+</script>
+</body>
+</html>
