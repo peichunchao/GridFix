@@ -225,7 +225,7 @@
 
     <h1>GridFix 隱私權政策</h1>
     <p class="meta">
-      <strong>生效日期：</strong>2026 年 8 月 10 日<br>
+      <strong>生效日期：</strong>2026 年 12 月 29 日<br>
       <strong>適用版本：</strong>GridFix 1.1 起
     </p>
 
@@ -278,7 +278,7 @@
       </li>
       <li><strong>為什麼需要「完整存取」而非「僅加入」：</strong>iOS 的「僅加入」權限只能寫入新項目，無法修改既有項目的屬性。喜好標記的同步屬於修改，因此必須使用完整存取權限。</li>
       <li><strong>本 App 不會：</strong>瀏覽、讀取、索引、分析或傳送您相簿中的其他照片。本 App 只會接觸「由本 App 建立的項目」以及「您主動透過系統選取器挑選的項目」。</li>
-      <li><strong>本 App 不會刪除您相簿中的任何項目。</strong>App 內相簿的「移除」只影響本 App 當次拍攝的清單，系統「照片」中的檔案不受影響。</li>
+      <li><strong>本 App 不會刪除您相簿中的任何項目。</strong>App 內相簿的「移除」只刪除本 App 自己保存的那一份，系統「照片」中的檔案不受影響。</li>
     </ul>
 
     <h3>4. 動作與方向感測器（陀螺儀／加速度計）</h3>
@@ -286,7 +286,7 @@
       <li><strong>用途：</strong>讀取重力方向，計算手機的俯仰與水平傾斜角度，據以即時校正取景畫面的透視變形，並顯示角度讀數與扶正提示。</li>
       <li><strong>處理方式：</strong>感測器讀數即時運算後即丟棄，不會被記錄成軌跡或歷史。</li>
       <li><strong>例外：</strong>若您使用「水平感測校正」功能，本 App 會將您量測到的<strong>固定偏移角度</strong>（兩個數值）與校正時間儲存在裝置本機，用於後續全程扣除。此資料不含位置、不含動作歷程，也不會離開裝置。</li>
-      <li><strong>本 App 不使用定位服務，也不會取得您的所在位置。</strong>關於既有照片中已含的位置標記如何處理，請參閱第三節。</li>
+      <li><strong>定位（2.2 起，僅訂閱或買斷用戶）：</strong>使用 GridFix 相機時，系統會詢問是否允許取得位置。同意後，拍攝位置只寫入您拍下的照片或影片檔案，<strong>不會另外儲存，也不會離開裝置</strong>。相機關閉後即停止取得位置。不同意也能正常拍攝。免費版不會詢問，也不會取得位置。既有照片中的位置標記如何處理，請參閱第三節。</li>
     </ul>
 
     <h3>5. 檔案</h3>
@@ -299,7 +299,7 @@
 
     <p>照片檔案本身通常帶有中繼資料（EXIF／TIFF），可能包含拍攝時間、相機與鏡頭型號、曝光參數，以及<strong>原始拍攝地點的 GPS 座標</strong>。本 App 對這些資料的處理如下：</p>
 
-    <p><strong>本 App 不會讀取、解析或傳送這些中繼資料的內容，也不會用它來判斷您的所在位置。</strong>本 App 未使用定位服務，任何情況下都不會主動為您的照片加上位置資訊。中繼資料在輸出檔中的去留，依方案而不同：</p>
+    <p><strong>本 App 只在裝置上讀取其中的焦距、尺寸與手機傾斜角度，用來計算校正，不會傳送這些資料，也不會用它來判斷您的所在位置。</strong>只有用 GridFix 相機拍攝、且您允許定位時，才會寫入拍攝位置；匯入的照片不會被加上位置。中繼資料在輸出檔中的去留，依方案而不同：</p>
 
     <div class="tablewrap">
       <table>
@@ -317,7 +317,7 @@
             <td><strong>不含任何中繼資料</strong></td>
             <td>完整保留相機當下產生的中繼資料</td>
           </tr>
-          <tr><td>錄影（訂閱功能）</td><td>─</td><td>影片檔不含位置資訊</td></tr>
+          <tr><td>錄影（訂閱功能）</td><td>─</td><td>允許定位時，影片檔含拍攝位置</td></tr>
         </tbody>
       </table>
     </div>
@@ -325,7 +325,7 @@
     <p>免費版保留拍攝日期，是為了讓修過的舊照片在系統「照片」中仍排在原本的時間位置，不會全部跳到今天；方向標籤則是影像顯示所必需。無論哪個方案，輸出時都會把方向（Orientation）與像素尺寸重寫成與校正後影像相符的值，因為校正後的影像已與原檔不同。</p>
 
     <div class="note">
-      <p>簡而言之：<strong>本 App 永遠不會替您的照片新增位置。免費版輸出會移除原本就有的位置，訂閱版則完整保留。</strong>因此，若您是訂閱用戶且打算公開分享編輯後的照片，而原始照片是在「相機」的定位權限開啟時拍攝的，該照片會仍帶有拍攝地點座標。您可以在系統「照片」App 分享時點選「選項」並關閉「位置」，或以其他工具移除後再行分享。</p>
+      <p>簡而言之：<strong>本 App 不會替匯入的照片新增位置。免費版輸出會移除原本就有的位置，訂閱版則完整保留；用 GridFix 相機拍攝時，只有在您允許定位後才會記錄位置。</strong>因此，若您是訂閱用戶且打算公開分享編輯後的照片，而原始照片是在「相機」的定位權限開啟時拍攝的，該照片會仍帶有拍攝地點座標。您可以在系統「照片」App 分享時點選「選項」並關閉「位置」，或以其他工具移除後再行分享。</p>
     </div>
 
     <h2>四、儲存在您裝置上的資料</h2>
@@ -344,7 +344,8 @@
           <tr><td>水平感測校正的偏移值與校正時間</td><td>UserDefaults</td><td>扣除感測器固定誤差</td></tr>
           <tr><td>評分提示的計次與上次提示時間</td><td>UserDefaults</td><td>避免重複打擾</td></tr>
           <tr><td>免費版每日編輯輸出次數與相機儲存張數，及其日期</td><td>鑰匙圈（Keychain）</td><td>計算免費額度</td></tr>
-          <tr><td>編輯紀錄庫（原圖副本、校正參數、成品與縮圖）</td><td>App 私有目錄</td><td>讓您回到先前的編輯繼續調整</td></tr>
+          <tr><td>編輯紀錄庫（匯入的原始檔、原圖副本、校正參數、成品與縮圖）</td><td>App 私有目錄</td><td>讓您回到先前的編輯繼續調整</td></tr>
+          <tr><td>App 內相簿（您用 GridFix 拍攝的照片與影片副本）</td><td>App 私有目錄</td><td>讓您查看與編輯拍好的內容</td></tr>
         </tbody>
       </table>
     </div>
@@ -353,17 +354,17 @@
 
     <h3>編輯紀錄庫</h3>
 
-    <p>當您匯入照片開始編輯時，本 App 會在裝置本機建立一筆「編輯紀錄」，讓您日後能回到同一張照片繼續調整。一筆紀錄包含作為編輯基準的原圖副本、目前的校正參數（引導線位置與各項角度、位移數值），以及校正後的成品與一張供列表顯示的縮圖。</p>
+    <p>當您匯入照片開始編輯時，本 App 會在裝置本機建立一筆「編輯紀錄」，讓您日後能回到同一張照片繼續調整。一筆紀錄包含您匯入的原始檔、作為編輯基準的原圖副本、目前的校正參數（引導線位置與各項角度、位移數值），以及校正後的成品與一張供列表顯示的縮圖。</p>
 
     <ul>
       <li><strong>儲存位置：</strong>本 App 在裝置上的私有目錄（Application Support），其他 App 無法讀取。</li>
       <li><strong>不會離開裝置：</strong>這些檔案已標記為排除備份，<strong>不會進入 iCloud 備份或電腦備份</strong>，也不會同步到您的其他裝置。它們與本 App 的其他資料一樣，不會被上傳到任何伺服器。</li>
-      <li><strong>數量上限：</strong>最多保留 100 筆，超過時自動淘汰最久未更新的一筆。</li>
+      <li><strong>數量上限：</strong>最多保留 100 筆，超過時自動淘汰最久未更新的一筆。匯入的原始檔合計最多約 1 GB，超過時從較舊的紀錄開始清除，紀錄本身仍會保留。</li>
       <li><strong>刪除方式：</strong>您可以在 App 內的紀錄列表中長按任一筆紀錄將其刪除；移除本 App 則會一併刪除全部紀錄。</li>
-      <li><strong>免費版的原圖副本</strong>長邊會縮至 4032 像素以節省空間；訂閱者則保留匯入時的完整解析度。</li>
+      <li><strong>免費版的編輯基準副本</strong>長邊會縮至 4032 像素以節省空間；訂閱者則保留匯入時的完整解析度。</li>
     </ul>
 
-    <p>您拍攝的照片與影片，其原始檔案存放於系統「照片」App 中，由您完全掌控。請注意本 App 內有兩份性質不同的清單：相機畫面中的「本次拍攝」僅存在於記憶體中，關閉相機即清空；上述的編輯紀錄庫則會長期保存，直到您刪除為止。</p>
+    <p>您拍攝的照片與影片會存入系統「照片」App，由您完全掌控。相機的 App 內相簿另外保存一份在本 App 自己的儲存空間，關閉 App 後仍會保留，不納入 iCloud 或電腦備份；您在相簿中移除該項目，或刪除本 App 時，這一份就會一併刪除。若您未允許存取「照片」，檔案只會保存在 App 內相簿中。上述的編輯紀錄庫同樣會保存到您刪除為止。</p>
 
     <p>此外，當您使用分享功能時，本 App 會在系統暫存目錄產生一份輸出檔交給分享對象。該檔案會在您下次分享時自動清除，也會隨 iOS 對暫存空間的清理一併移除。</p>
 
@@ -428,7 +429,7 @@
 
     <h1>GridFix Privacy Policy</h1>
     <p class="meta">
-      <strong>Effective date:</strong> 10 August 2026<br>
+      <strong>Effective date:</strong> 29 December 2026<br>
       <strong>Applies to:</strong> GridFix 1.1 and later
     </p>
 
@@ -464,12 +465,12 @@
     <h3>Photos (full access)</h3>
     <p>Used to (a) save the photos and videos you capture into the system Photos app, and (b) mirror the “favourite” flag you set inside the app onto that same item in Photos.</p>
     <p>Full access is required rather than add-only because iOS’s add-only authorisation can create new items but cannot modify existing ones, and setting a favourite is a modification.</p>
-    <p>GridFix does <strong>not</strong> browse, read, index, analyse, or transmit any other photo in your library. It touches only items it created itself, and items you explicitly choose through the system picker. It never deletes anything from your library — “remove” in the in-app gallery affects only that session’s list.</p>
+    <p>GridFix does <strong>not</strong> browse, read, index, analyse, or transmit any other photo in your library. It touches only items it created itself, and items you explicitly choose through the system picker. It never deletes anything from your library — “remove” in the in-app album deletes only the app’s own copy.</p>
 
     <h3>Motion sensors</h3>
     <p>Used to read the direction of gravity, from which the app derives the device’s pitch and roll in order to correct perspective live and to show the angle readout. Readings are used and discarded; no motion history is kept.</p>
     <p>If you use the sensor calibration feature, the app stores the two measured offset angles and the date on your device, so the same fixed error can be subtracted from later readings. This contains no location and no motion history.</p>
-    <p><strong>GridFix does not use location services.</strong> For how location tags already present in an existing photo are handled, see section 3.</p>
+    <p><strong>Location (from version 2.2, subscribers and lifetime purchasers only).</strong> When you use the GridFix camera, iOS asks whether it may use your location. If you agree, the place is written into the photo or video you take and nowhere else: <strong>it is not stored separately and never leaves your device</strong>. GridFix stops using location when you close the camera. If you decline, the camera works as before. The free tier never asks for or obtains your location. For how location tags already present in an existing photo are handled, see section 3.</p>
 
     <h3>Files</h3>
     <p>Used to import photos, including RAW, from the Files app or iCloud Drive. The app can access only the files you explicitly select in the system picker.</p>
@@ -478,7 +479,7 @@
 
     <p>A photo file usually carries metadata of its own (EXIF/TIFF), which may include the capture time, the camera and lens, exposure settings, and <strong>the GPS coordinates of where it was taken</strong>. GridFix handles this as follows:</p>
 
-    <p><strong>GridFix does not read, parse, or transmit the contents of that metadata, and does not use it to determine where you are.</strong> GridFix does not use location services and never adds location information to your photos under any circumstances. What survives into an exported file depends on your tier:</p>
+    <p><strong>GridFix reads only the focal length, dimensions and recorded tilt, on your device, to calculate the correction. It does not transmit this data or use it to determine where you are.</strong> A location is written only to photos and videos taken with the GridFix camera, and only if you allow it; imported photos never have one added. What survives into an exported file depends on your tier:</p>
 
     <div class="tablewrap">
       <table>
@@ -496,7 +497,7 @@
             <td><strong>No metadata at all</strong></td>
             <td>The metadata the camera produced is retained in full</td>
           </tr>
-          <tr><td>Video (a subscriber feature)</td><td>—</td><td>Recordings contain no location information</td></tr>
+          <tr><td>Video (a subscriber feature)</td><td>—</td><td>Recordings contain the location if you allow it</td></tr>
         </tbody>
       </table>
     </div>
@@ -504,7 +505,7 @@
     <p>The capture date is kept on free exports so an edited older photo still sits in its original place in the Photos timeline rather than jumping to today; the orientation tag is required for the image to display correctly. On either tier, orientation and pixel dimensions are rewritten to match the corrected image, because the corrected image differs from the original.</p>
 
     <div class="note">
-      <p>In short: <strong>GridFix never adds location to your photos. Free exports remove location that was already there; subscriber exports keep it.</strong> So if you are a subscriber intending to share an edited photo publicly, and the original was taken with the Camera's location permission enabled, that photo will still carry the coordinates of where it was taken. You can turn this off in the system Photos app by tapping “Options” in the share sheet and disabling “Location”, or strip it with a tool of your choice before sharing.</p>
+      <p>In short: <strong>GridFix never adds location to photos you import. Free exports remove location that was already there; subscriber exports keep it. Shots taken with the GridFix camera record a location only if you allow it.</strong> So if you are a subscriber intending to share an edited photo publicly, and the original was taken with the Camera's location permission enabled, that photo will still carry the coordinates of where it was taken. You can turn this off in the system Photos app by tapping “Options” in the share sheet and disabling “Location”, or strip it with a tool of your choice before sharing.</p>
     </div>
 
     <h2>4. Data stored on your device</h2>
@@ -521,7 +522,8 @@
           <tr><td>Sensor calibration offsets and date</td><td>UserDefaults</td><td>Subtract a fixed sensor error</td></tr>
           <tr><td>Review prompt counters</td><td>UserDefaults</td><td>Avoid asking repeatedly</td></tr>
           <tr><td>Free-tier daily editor-export count and camera-save count, and their date</td><td>Keychain</td><td>Enforce the free allowances</td></tr>
-          <tr><td>Edit-record library (baseline copy, correction parameters, result and thumbnail)</td><td>App-private directory</td><td>Let you return to an earlier edit</td></tr>
+          <tr><td>Edit-record library (imported original, baseline copy, correction parameters, result and thumbnail)</td><td>App-private directory</td><td>Let you return to an earlier edit</td></tr>
+          <tr><td>In-app album (copies of the photos and videos you take with GridFix)</td><td>App-private directory</td><td>Let you review and edit what you have taken</td></tr>
         </tbody>
       </table>
     </div>
@@ -530,17 +532,17 @@
 
     <h3>Edit-record library</h3>
 
-    <p>When you import a photo to edit, GridFix creates an “edit record” on your device so you can come back to that photo and carry on adjusting it later. A record holds a baseline copy of the photo, the current correction parameters (guide-line positions and the various angle and offset values), the corrected result, and a thumbnail for the list.</p>
+    <p>When you import a photo to edit, GridFix creates an “edit record” on your device so you can come back to that photo and carry on adjusting it later. A record holds the original file you imported, a baseline copy of the photo, the current correction parameters (guide-line positions and the various angle and offset values), the corrected result, and a thumbnail for the list.</p>
 
     <ul>
       <li><strong>Where:</strong> a directory private to GridFix on your device (Application Support), which no other app can read.</li>
       <li><strong>It does not leave the device:</strong> these files are marked as excluded from backup, so they <strong>do not go into iCloud or computer backups</strong> and do not sync to your other devices. Like everything else in the app, they are never uploaded to any server.</li>
-      <li><strong>Limit:</strong> at most 100 records are kept; beyond that the least recently updated one is discarded automatically.</li>
+      <li><strong>Limit:</strong> at most 100 records are kept; beyond that the least recently updated one is discarded automatically. Imported original files are kept up to about 1 GB in total; past that, those of older records are cleared first, and the records themselves stay.</li>
       <li><strong>Deleting:</strong> press and hold any record in the in-app list to delete it; removing the app deletes all of them.</li>
       <li><strong>On the free tier</strong> the baseline copy is reduced to 4032 pixels on its long edge to save space; subscribers keep the full resolution the photo was imported at.</li>
     </ul>
 
-    <p>Photos and videos you capture live in the system Photos app, under your control. Note that the app has two distinct lists: the camera's “this session” strip exists only in memory and is cleared when you close the camera, while the edit-record library above persists until you delete it.</p>
+    <p>Photos and videos you capture are saved to the system Photos app, under your control. The camera’s in-app album keeps a second copy in the app’s own storage. It stays there after you close the app, is excluded from iCloud and computer backups, and is deleted when you remove the item from the album or delete the app. If you have not allowed access to Photos, the file is kept only in the in-app album. The edit-record library above likewise persists until you delete it.</p>
 
     <p>Separately, when you share an export, GridFix writes the finished file to the system temporary directory to hand it over. That file is cleared the next time you share, and is removed along with anything else iOS reclaims from temporary storage.</p>
 
